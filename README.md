@@ -1,3 +1,7 @@
+# Meine Notizen
+
+Installiert mit `npm create vite@latest` und Auswahl von `react +typescript` (ohne React Compiler)
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
