@@ -22,10 +22,18 @@ function App() {
 
   const [counts, setCounts] = useState([0])
 
-  function handleChange(index: number, newCount: number) {
-    const newCounts = [...counts]
-    newCounts[index] = newCount
-    setCounts(newCounts)
+  function handleChange(index: number, value: number) {
+    // setCounts(prev => ...) instead of using counts directly:
+    // handleChange closes over the counts value at render time.
+    // If React batches two updates, both handlers see the same
+    // stale snapshot — the second would overwrite the first.
+    // The callback form receives the actual current state as prev,
+    // avoiding stale closure issues.
+    setCounts((prev) => {
+      const next = [...prev]
+      next[index] = value
+      return next
+    })
   }
 
   return (
