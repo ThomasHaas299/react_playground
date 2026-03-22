@@ -12,6 +12,7 @@ function App() {
       >
         Count is {count}
       </button>
+      <p>Count is {count}</p>
     </>
   )
 }
