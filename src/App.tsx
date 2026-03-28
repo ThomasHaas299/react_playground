@@ -1,19 +1,45 @@
 import { useState } from 'react'
 import './App.css'
 
-function App() {
-  const [count, setCount] = useState(0)
-
+function Cell() {
   return (
     <>
-      <button
-        className="counter"
-        onClick={() => setCount((count) => count + 1)}
-      >
-        Count is {count}
-      </button>
-      <p>Count is {count}</p>
+      <button className="button"></button>
     </>
+  )
+}
+
+function Board() {
+  return (
+    <>
+      <div className="line">
+        <Cell />
+        <Cell />
+        <Cell />
+      </div>
+      <div className="line">
+        <Cell />
+        <Cell />
+        <Cell />
+      </div>
+      <div className="line">
+        <Cell />
+        <Cell />
+        <Cell />
+      </div>
+    </>
+  )
+}
+
+function App() {
+  const [xIsNext, setXIsNext] = useState(true)
+
+  return (
+    <div className="App">
+      <div className="board">
+        <Board />
+      </div>
+    </div>
   )
 }
 

@@ -1,0 +1,26 @@
+.board {
+  display: inline-block;
+  border-top: 1px solid black;
+  border-left: 1px solid black;
+}
+
+.line {
+  display: flex;
+}
+
+.button {
+  border: none;
+  border-right: 1px solid black;
+  border-bottom: 1px solid black;
+  padding: 1em;
+  font-size: 40px;
+  width: 80px;
+  height: 80px;
+  background: none;
+  cursor: pointer;
+
+  &:hover {
+    background: black;
+    color: white;
+  }
+}
